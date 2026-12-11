@@ -1,0 +1,21 @@
+﻿Barramento;Componente;Fluxo medido;Resultado;Latência (ms);Observações
+nuvem;I2;ods.i1.detections -> ods.i2.tracks;SEM RESPOSTA;;Sem resposta correlacionada em ods.i2.tracks após 45s para message_id=f2ccc44d-39a9-4486-9646-c30b4e87520e.
+nuvem;I9;ods.i1.detections -> ods.i9.ppe_compliance;MEDIDO;917.694;
+nuvem;S1;ods.i2.tracks -> ods.s1.position;BLOQUEADO;;Defina ODS_TEST_SOURCE_ID para uma fonte de teste cadastrada no ZONES do S1.
+nuvem;P6;Replay SEEK;MEDIDO;927.424;
+nuvem;P7;Move fora do limite;SEM RESPOSTA;;"Sem partição atribuída para ods.p7.move.reply; confira tópico, ACLs e broker."
+nuvem;S2;Comando de regra inválida;MEDIDO;3837.632;
+nuvem;S3;Comando de alerta inválido;MEDIDO;1123.948;
+nuvem;S4;Consulta de clipe inexistente;SEM RESPOSTA;;"Sem partição atribuída para ods.s4.clip.reply; confira tópico, ACLs e broker."
+nuvem;S5;Consulta de métricas;MEDIDO;984.281;
+nuvem;S6;Comando de léxico inexistente;MEDIDO;1353.472;
+jetson;I2;ods.i1.detections -> ods.i2.tracks;SEM RESPOSTA;;"Sem partição atribuída para ods.i2.tracks; confira tópico, ACLs e broker."
+jetson;I9;ods.i1.detections -> ods.i9.ppe_compliance;SEM RESPOSTA;;"Sem partição atribuída para ods.i9.ppe_compliance; confira tópico, ACLs e broker."
+jetson;S1;ods.i2.tracks -> ods.s1.position;BLOQUEADO;;Defina ODS_TEST_SOURCE_ID para uma fonte de teste cadastrada no ZONES do S1.
+jetson;P6;Replay SEEK;SEM RESPOSTA;;"Sem partição atribuída para ods.p6.replay.reply; confira tópico, ACLs e broker."
+jetson;P7;Move fora do limite;SEM RESPOSTA;;"Sem partição atribuída para ods.p7.move.reply; confira tópico, ACLs e broker."
+jetson;S2;Comando de regra inválida;SEM RESPOSTA;;"Sem partição atribuída para ods.s2.rules.reply; confira tópico, ACLs e broker."
+jetson;S3;Comando de alerta inválido;SEM RESPOSTA;;"Sem partição atribuída para ods.s3.alert.reply; confira tópico, ACLs e broker."
+jetson;S4;Consulta de clipe inexistente;SEM RESPOSTA;;"Sem partição atribuída para ods.s4.clip.reply; confira tópico, ACLs e broker."
+jetson;S5;Consulta de métricas;SEM RESPOSTA;;"Sem partição atribuída para ods.s5.metrics.reply; confira tópico, ACLs e broker."
+jetson;S6;Comando de léxico inexistente;SEM RESPOSTA;;"Sem partição atribuída para ods.s6.synthesis.reply; confira tópico, ACLs e broker."
